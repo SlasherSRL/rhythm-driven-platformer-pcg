@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProceduralGen", "ProceduralGen.csproj", "{050C4B71-5505-49E6-94F1-594EB663F2AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{050C4B71-5505-49E6-94F1-594EB663F2AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{050C4B71-5505-49E6-94F1-594EB663F2AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{050C4B71-5505-49E6-94F1-594EB663F2AE}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{050C4B71-5505-49E6-94F1-594EB663F2AE}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{050C4B71-5505-49E6-94F1-594EB663F2AE}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{050C4B71-5505-49E6-94F1-594EB663F2AE}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal

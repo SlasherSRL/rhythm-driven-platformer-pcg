@@ -1,0 +1,15 @@
+Everything is in the procedural gen folder.
+The application can be found in the build subfolder
+There is both a no debug and debug version so open ProceduralGenNoDebug.exe
+SUpported Operating system is Windows
+
+
+
+When the .exe is ran you will be launched into a generated level. To get a new level, simply close the application and open it again.
+if the .exe fails to run, open the Project through godot and run it there.
+Code can also be found in the procedural gen folder in the scripts subfolder.
+
+The assets that are used are found in gametiles, however all assets from the asset pack can be found in the tiles folder
+
+
+The video with narration about the Project can be found in the video subfolder.

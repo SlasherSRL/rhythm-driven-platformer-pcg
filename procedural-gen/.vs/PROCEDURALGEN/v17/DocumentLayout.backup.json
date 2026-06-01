@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\generation\\chunkplanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\generation\\chunkplanner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\generation\\tileplacementgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\generation\\tileplacementgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\levels\\maintestlevel\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:levels\\maintestlevel\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\chunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\chunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\levels\\maintestlevel\\characterbody2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:levels\\maintestlevel\\characterbody2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\chunkactiontemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\chunkactiontemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\chunkactionlibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\chunkactionlibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\chunkaddontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\chunkaddontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\chunkaddon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\chunkaddon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\chunkaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\chunkaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\chunkactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\chunkactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\generation\\generationconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\generation\\generationconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\levels\\maintestlevel\\camera2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:levels\\maintestlevel\\camera2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\tiletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\tiletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\biometileset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\biometileset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\biomes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\biomes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\generation\\rhythmgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\generation\\rhythmgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\data\\actionintensity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\data\\actionintensity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|c:\\users\\karden-3-local\\github repos\\s0007e-specialisation-project-slashersrl\\procedural-gen\\scripts\\generation\\worlddataparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050C4B71-5505-49E6-94F1-594EB663F2AE}|ProceduralGen.csproj|solutionrelative:scripts\\generation\\worlddataparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Level.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Levels\\MainTestLevel\\Level.cs",
+              "RelativeDocumentMoniker": "Levels\\MainTestLevel\\Level.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Levels\\MainTestLevel\\Level.cs",
+              "RelativeToolTip": "Levels\\MainTestLevel\\Level.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwEMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T08:23:53.051Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Chunk.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\Chunk.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\Chunk.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\Chunk.cs",
+              "RelativeToolTip": "Scripts\\Data\\Chunk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T08:23:44.714Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TilePlacementGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\TilePlacementGenerator.cs",
+              "RelativeDocumentMoniker": "Scripts\\Generation\\TilePlacementGenerator.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\TilePlacementGenerator.cs",
+              "RelativeToolTip": "Scripts\\Generation\\TilePlacementGenerator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T09:55:04.89Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChunkAddonType.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkAddonType.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\ChunkAddonType.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkAddonType.cs",
+              "RelativeToolTip": "Scripts\\Data\\ChunkAddonType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:37:56.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChunkAddon.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkAddon.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\ChunkAddon.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkAddon.cs",
+              "RelativeToolTip": "Scripts\\Data\\ChunkAddon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:37:51.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WorldDataParser.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\WorldDataParser.cs",
+              "RelativeDocumentMoniker": "Scripts\\Generation\\WorldDataParser.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\WorldDataParser.cs",
+              "RelativeToolTip": "Scripts\\Generation\\WorldDataParser.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwGYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:55:08.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ActionIntensity.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ActionIntensity.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\ActionIntensity.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ActionIntensity.cs",
+              "RelativeToolTip": "Scripts\\Data\\ActionIntensity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:19:19.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChunkPlanner.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\ChunkPlanner.cs",
+              "RelativeDocumentMoniker": "Scripts\\Generation\\ChunkPlanner.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\ChunkPlanner.cs",
+              "RelativeToolTip": "Scripts\\Generation\\ChunkPlanner.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAgwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T09:13:32.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChunkActionTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkActionTemplate.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\ChunkActionTemplate.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkActionTemplate.cs",
+              "RelativeToolTip": "Scripts\\Data\\ChunkActionTemplate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T10:42:03.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChunkActionLibrary.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkActionLibrary.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\ChunkActionLibrary.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkActionLibrary.cs",
+              "RelativeToolTip": "Scripts\\Data\\ChunkActionLibrary.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAQwE4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:47:45.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChunkAction.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkAction.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\ChunkAction.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkAction.cs",
+              "RelativeToolTip": "Scripts\\Data\\ChunkAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:47:27.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChunkActionType.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkActionType.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\ChunkActionType.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\ChunkActionType.cs",
+              "RelativeToolTip": "Scripts\\Data\\ChunkActionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:47:26.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RhythmGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\RhythmGenerator.cs",
+              "RelativeDocumentMoniker": "Scripts\\Generation\\RhythmGenerator.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\RhythmGenerator.cs",
+              "RelativeToolTip": "Scripts\\Generation\\RhythmGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T09:42:39.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Biomes.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\Biomes.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\Biomes.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\Biomes.cs",
+              "RelativeToolTip": "Scripts\\Data\\Biomes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T08:29:24.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BiomeTileSet.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\BiomeTileSet.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\BiomeTileSet.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\BiomeTileSet.cs",
+              "RelativeToolTip": "Scripts\\Data\\BiomeTileSet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T08:26:00.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TileType.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\TileType.cs",
+              "RelativeDocumentMoniker": "Scripts\\Data\\TileType.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Data\\TileType.cs",
+              "RelativeToolTip": "Scripts\\Data\\TileType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T11:29:45.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CharacterBody2d.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Levels\\MainTestLevel\\CharacterBody2d.cs",
+              "RelativeDocumentMoniker": "Levels\\MainTestLevel\\CharacterBody2d.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Levels\\MainTestLevel\\CharacterBody2d.cs",
+              "RelativeToolTip": "Levels\\MainTestLevel\\CharacterBody2d.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T09:13:36.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Camera2d.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Levels\\MainTestLevel\\Camera2d.cs",
+              "RelativeDocumentMoniker": "Levels\\MainTestLevel\\Camera2d.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Levels\\MainTestLevel\\Camera2d.cs",
+              "RelativeToolTip": "Levels\\MainTestLevel\\Camera2d.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T09:13:32.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GenerationConfig.cs",
+              "DocumentMoniker": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\GenerationConfig.cs",
+              "RelativeDocumentMoniker": "Scripts\\Generation\\GenerationConfig.cs",
+              "ToolTip": "C:\\Users\\karden-3-local\\Github repos\\s0007e-specialisation-project-SlasherSRL\\procedural-gen\\Scripts\\Generation\\GenerationConfig.cs",
+              "RelativeToolTip": "Scripts\\Generation\\GenerationConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T08:23:17.208Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
