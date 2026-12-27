@@ -78,5 +78,7 @@ To regenerate levels restart the application.
 
 * **2D Sprites & Tiles** [New Platformer Pack](https://kenney.nl/assets/new-platformer-pack) by [Kenney](https://kenney.nl) (CC0 1.0 Universal).
 
+## License
+The source code is distributed under the [MIT License](LICENSE). The included 2026 project report is provided for reading and educational reference only.
 
 
