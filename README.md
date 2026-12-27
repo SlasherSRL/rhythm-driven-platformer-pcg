@@ -18,7 +18,7 @@ Rather than relying on pure randomness, the generator populates fixed-size level
 
 * **Playable Build:** Test the generator and play through generated levels firsthand (builds can be found in build folder).
 
-* **Project Report (2026):** Full documentation covering the algorithm's design, testing, and evaluation (`[ProceduralGenerationReport.pdf]`).
+* **Project Report (2026):** Full documentation covering the algorithm's design, testing, and evaluation (`ProceduralGenerationReport.pdf`).
 
 
 
@@ -48,9 +48,9 @@ Rather than relying on pure randomness, the generator populates fixed-size level
 
 ### Running the Build
 
-1. Navigate to the `[procedural-gen/Build]` folder
+1. Navigate to the `procedural-gen/Build` folder
 
-2. Run `[ProceduralGenNoDebug.exe]`. This project was built and tested with Windows
+2. Run `ProceduralGenNoDebug.exe`. This project was built and tested with Windows
 
 
 
