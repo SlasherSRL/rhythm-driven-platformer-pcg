@@ -20,8 +20,6 @@ Rather than relying on pure randomness, the generator populates fixed-size level
 
 * **Project Report (2026):** Full documentation covering the algorithm's design, testing, and evaluation (`ProceduralGenerationReport.pdf`).
 
-
-
 ## How It Works
 
 * **Rhythm-Driven Difficulty Budgets:** Rhythm is modeled as a sequence of numerical budgets that control challenge intensity and pacing over time.
@@ -31,20 +29,12 @@ Rather than relying on pure randomness, the generator populates fixed-size level
 * **Global Playability Pass:** Before terrain tiles are placed, a global validation pass connects adjacent chunks and enforces playability constraints so no impossible jumps occur.
 
 
-
 ## Tech Stack
 
-* **Engine / Framework:** Godot
-
+* **Engine / Framework:** Godot (.NET)
 * **Language:** C#
 
-
-
-
-
 ## Getting Started
-
-
 
 ### Running the Build
 
