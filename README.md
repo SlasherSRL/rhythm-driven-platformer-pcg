@@ -1,4 +1,4 @@
-\#Rhythm defined difficulty procedural generation
+#Rhythm defined difficulty procedural generation
 
 
 
@@ -6,7 +6,7 @@ A procedural level generation algorithm for 2D platformers that uses rhythmic pa
 
 
 
-\## About the Project
+## About the Project
 
 Traditional procedural generation often struggles to balance variety with fair, intentional pacing. This project addresses that challenge by representing rhythm as a sequence of difficulty budgets that dictate the flow of gameplay challenges across a 2D platformer level.
 
@@ -14,51 +14,51 @@ Rather than relying on pure randomness, the generator populates fixed-size level
 
 
 
-\*\*Included in this repository:\*\*
+**Included in this repository:**
 
-\* \*\*Playable Build:\*\* Test the generator and play through generated levels firsthand (builds can be found in build folder).
+* **Playable Build:** Test the generator and play through generated levels firsthand (builds can be found in build folder).
 
-\* \*\*Project Report (2026):\*\* Full documentation covering the algorithm's design, testing, and evaluation (`\[ProceduralGenerationReport.pdf]`).
-
-
-
-\## How It Works
-
-\* \*\*Rhythm-Driven Difficulty Budgets:\*\* Rhythm is modeled as a sequence of numerical budgets that control challenge intensity and pacing over time.
-
-\* \*\*Chunk \& Template Generation:\*\* Levels are divided into fixed-size chunks populated with predefined action templates (such as gaps, ramps, and height changes), each assigned a difficulty cost that cannot exceed the chunk's budget.
-
-\* \*\*Global Playability Pass:\*\* Before terrain tiles are placed, a global validation pass connects adjacent chunks and enforces playability constraints so no impossible jumps occur.
+* **Project Report (2026):** Full documentation covering the algorithm's design, testing, and evaluation (`[ProceduralGenerationReport.pdf]`).
 
 
 
-\## Tech Stack
+## How It Works
 
-\* \*\*Engine / Framework:\*\* Godot
+* **Rhythm-Driven Difficulty Budgets:** Rhythm is modeled as a sequence of numerical budgets that control challenge intensity and pacing over time.
 
-\* \*\*Language:\*\* C#
+* **Chunk & Template Generation:** Levels are divided into fixed-size chunks populated with predefined action templates (such as gaps, ramps, and height changes), each assigned a difficulty cost that cannot exceed the chunk's budget.
 
-
-
-
-
-\## Getting Started
+* **Global Playability Pass:** Before terrain tiles are placed, a global validation pass connects adjacent chunks and enforces playability constraints so no impossible jumps occur.
 
 
 
-\### Running the Build
+## Tech Stack
 
-1\. Navigate to the `\[procedural-gen/Build]` folder
+* **Engine / Framework:** Godot
 
-2\. Run `\[ProceduralGenNoDebug.exe]`. This project was built and tested with Windows
+* **Language:** C#
 
 
 
-\### Controls
 
-\* \*\*Move:\*\* `A` / `D` 
 
-\* \*\*Jump:\*\* `Space`
+## Getting Started
+
+
+
+### Running the Build
+
+1. Navigate to the `[procedural-gen/Build]` folder
+
+2. Run `[ProceduralGenNoDebug.exe]`. This project was built and tested with Windows
+
+
+
+### Controls
+
+* **Move:** `A` / `D` 
+
+* **Jump:** `Space`
 
 
 
@@ -66,17 +66,17 @@ To regenerate levels restart the application.
 
 
 
-\## Key Takeaways from the Report
+## Key Takeaways from the Report
 
-\* \*\*Consistent Progression:\*\* Representing rhythm as sequential difficulty budgets successfully produces repeatable pacing curves without sacrificing layout variety.
+* **Consistent Progression:** Representing rhythm as sequential difficulty budgets successfully produces repeatable pacing curves without sacrificing layout variety.
 
-\* \*\*Guaranteed Playability:\*\* Combining cost-constrained action templates with a global connectivity pass reliably generates complete, beatable 2D platformer levels.
+* **Guaranteed Playability:** Combining cost-constrained action templates with a global connectivity pass reliably generates complete, beatable 2D platformer levels.
 
 
 
-\## Credits \& Assets
+## Credits & Assets
 
-\* \*\*2D Sprites \& Tiles\*\* \[New Platformer Pack](https://kenney.nl) by \[Kenney](https://kenney.nl) (CC0 1.0 Universal).
+* **2D Sprites & Tiles** [New Platformer Pack](https://kenney.nl) by [Kenney](https://kenney.nl) (CC0 1.0 Universal).
 
 
 
