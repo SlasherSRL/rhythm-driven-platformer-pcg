@@ -76,7 +76,7 @@ To regenerate levels restart the application.
 
 ## Credits & Assets
 
-* **2D Sprites & Tiles** [New Platformer Pack](https://kenney.nl) by [Kenney](https://kenney.nl) (CC0 1.0 Universal).
+* **2D Sprites & Tiles** [New Platformer Pack]([https://kenney.nl](https://kenney.nl/assets/new-platformer-pack)) by [Kenney](https://kenney.nl) (CC0 1.0 Universal).
 
 
 
